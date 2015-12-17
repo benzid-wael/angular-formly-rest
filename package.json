@@ -17,7 +17,9 @@
     "django-rest-formly"
   ],
   "license": "MIT",
-  "dependencies": {},
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
     "pretest": "tsc test/**/*.ts test/*.ts src/**/*.ts --module commonjs",
     "test": "mocha --recursive"
